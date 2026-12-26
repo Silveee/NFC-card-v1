@@ -39,7 +39,6 @@ $0.00
 
 
 
-<img width="835" height="463" alt="image" src="https://github.com/user-attachments/assets/26e42a8c-9809-4152-8d8d-6744ff677b58" />
 <img width="835" height="463" alt="image" src="https://github.com/user-attachments/assets/10dcbe69-212b-4b7f-9a90-6b4735495666" />
 
 <img width="858" height="464" alt="image" src="https://github.com/user-attachments/assets/ce6bfbd4-d716-404a-9db5-5f1e2c5a10a0" />
